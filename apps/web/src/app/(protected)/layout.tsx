@@ -1,0 +1,12 @@
+'use client';
+
+import React from 'react';
+import { AuthGuard } from '@/components/auth';
+
+export default function ProtectedLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return <AuthGuard>{children}</AuthGuard>;
+}
